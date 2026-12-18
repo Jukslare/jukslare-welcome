@@ -1,0 +1,29 @@
+{
+  "name": "jukslare-welcome",
+  "version": "1.0.0",
+  "description": "Discord qarşılama botu: yeni üzvləri salamlayır və avtomatik rol verir. Jukslare tərəfindən hazırlanıb.",
+  "main": "index.js",
+  "author": "Jukslare (https://github.com/Jukslare)",
+  "license": "MIT",
+  "homepage": "https://github.com/Jukslare/jukslare-welcome#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jukslare/jukslare-welcome.git"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "welcome",
+    "autorole",
+    "jukslare"
+  ],
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}
